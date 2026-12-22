@@ -1,0 +1,164 @@
+/* Блог «Три міста Каріни»: слива, корал, пісок */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Verdana, Geneva, sans-serif;
+    font-size: 16px;
+    line-height: 1.65;
+    color: #33232f;
+    background: #fbf6f1;
+}
+
+.rk-hero {
+    padding: 36px 6%;
+    color: #fff;
+    text-align: center;
+    background: linear-gradient(135deg, #46246d, #a53f63);
+}
+
+.rk-hero h1 {
+    margin: 0 0 8px;
+}
+
+.rk-hero p {
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+.rk-nav {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    background: #2d1b33;
+}
+
+.rk-nav ul,
+.rk-footer ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px;
+    margin: 0;
+    padding: 10px;
+    list-style: none;
+}
+
+.rk-nav a {
+    display: block;
+    padding: 4px 14px;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 20px;
+}
+
+.rk-nav a:hover,
+.rk-nav a[aria-current="page"] {
+    background: #c8556f;
+}
+
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 10px 20px 30px;
+}
+
+h2 {
+    color: #46246d;
+    border-bottom: 3px solid #e59a84;
+}
+
+figure {
+    margin: 0;
+}
+
+main figure {
+    max-width: 640px;
+    background: #fff;
+    border: 1px solid #ead9cf;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+img,
+iframe {
+    max-width: 100%;
+}
+
+figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+figcaption {
+    padding: 10px 14px;
+    font-size: 14px;
+}
+
+.photo-gallery ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 18px;
+    padding: 0;
+    list-style: none;
+}
+
+iframe {
+    border: 0;
+    border-radius: 12px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    max-width: 520px;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    padding: 10px;
+    font: inherit;
+    border: 2px solid #d8c3cf;
+    border-radius: 8px;
+}
+
+.rk-consent label {
+    margin-left: 6px;
+}
+
+button {
+    align-self: flex-start;
+    padding: 10px 26px;
+    font: inherit;
+    color: #fff;
+    background: #a53f63;
+    border: 0;
+    border-radius: 24px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #46246d;
+}
+
+.rk-footer {
+    padding: 16px;
+    text-align: center;
+    color: #f3e6ee;
+    background: #2d1b33;
+}
+
+.rk-footer a {
+    color: #f7b9a5;
+}
+
+.rk-social {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}

@@ -1,0 +1,226 @@
+/* ПР3, World Trivia. Виконала Рахова Каріна, ТК-41 */
+
+/* Сторінка */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    color: #333;
+    background: #f4f4f4;
+}
+
+header {
+    background-color: #333;
+}
+
+/* Меню */
+.rk-menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.rk-menu li {
+    margin: 10px;
+}
+
+.rk-menu a {
+    color: white;
+    text-decoration: none;
+}
+
+.rk-menu a:hover,
+.rk-menu a:focus {
+    text-decoration: underline;
+}
+
+/* Секції та заголовки */
+section {
+    margin: 20px 0;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+h1,
+h2 {
+    color: #0654b3;
+}
+
+/* Факти */
+.rk-fact {
+    display: flex;
+    align-items: center;
+    margin-bottom: 16px;
+    padding: 12px;
+    background: white;
+    border-left: 4px solid #0654b3;
+}
+
+.rk-fact img {
+    flex: 0 0 auto;
+    width: 150px;
+    margin-right: 20px;
+    border-radius: 5px;
+}
+
+.rk-fact h3 {
+    margin: 0 0 6px;
+}
+
+.rk-fact p {
+    margin: 0;
+}
+
+/* Категорії */
+.rk-topics {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    list-style: none;
+    padding: 0;
+}
+
+.rk-topics a {
+    display: block;
+    padding: 10px 18px;
+    color: #0654b3;
+    text-decoration: none;
+    background: white;
+    border-bottom: 3px solid #0654b3;
+}
+
+.rk-topics a:hover,
+.rk-topics a:focus {
+    color: white;
+    background: #0654b3;
+}
+
+/* Таблиця */
+.rk-scroll {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th,
+td {
+    padding: 8px;
+    text-align: center;
+    border-bottom: 1px solid #ccc;
+}
+
+th {
+    color: white;
+    background: #333;
+}
+
+/* Кнопка з пульсацією */
+.rk-pulse {
+    padding: 14px 32px;
+    font-size: 17px;
+    font-weight: bold;
+    color: white;
+    background: #0654b3;
+    border: 0;
+    border-radius: 40px;
+    cursor: pointer;
+    animation: rk-beat 1.8s ease-in-out infinite;
+}
+
+.rk-pulse:hover {
+    background: #333;
+}
+
+@keyframes rk-beat {
+    0%, 100% { transform: scale(1); }
+    50%      { transform: scale(1.07); }
+}
+
+/* Форма */
+.rk-form {
+    display: flex;
+    flex-direction: column;
+    max-width: 480px;
+}
+
+.rk-form input,
+.rk-form textarea,
+.rk-form button {
+    margin-top: 10px;
+    padding: 10px;
+    font: inherit;
+}
+
+.rk-form label {
+    margin-top: 10px;
+}
+
+.rk-form button {
+    color: white;
+    background: #0654b3;
+    border: 0;
+    cursor: pointer;
+}
+
+.rk-form button:hover {
+    background: #333;
+}
+
+footer {
+    padding: 16px;
+    text-align: center;
+    color: white;
+    background: #333;
+}
+
+footer a {
+    color: white;
+}
+
+/* Прихований текст для screen reader */
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+.rk-jump {
+    position: absolute;
+    left: -9999px;
+}
+
+.rk-jump:focus {
+    left: 8px;
+    top: 8px;
+    padding: 8px;
+    color: white;
+    background: #0654b3;
+}
+
+@media (max-width: 600px) {
+    .rk-fact {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .rk-fact img {
+        margin: 0 0 10px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .rk-pulse {
+        animation: none;
+    }
+}

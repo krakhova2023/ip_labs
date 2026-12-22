@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World Trivia — вікторини на щодень</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a href="#rk-content" class="rk-jump">Одразу до змісту</a>
+
+    <header>
+        <nav aria-label="Навігація по сторінці">
+            <ul class="rk-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#trivia">Trivia</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#scores">Scores</a></li>
+                <li><a href="#subscribe">Subscribe</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="rk-content">
+        <section id="home">
+            <h1>World Trivia: цікавість, що тренується</h1>
+            <p>
+                Компанія World Trivia створює короткі вікторини для тих, кому мало просто знати відповідь —
+                хочеться ще й зрозуміти, чому вона така. Обирайте категорію, перевіряйте себе
+                та порівнюйте результати з іншими гравцями.
+            </p>
+        </section>
+
+        <section id="trivia">
+            <h2>Trivia: чотири факти для розігріву</h2>
+
+            <article class="rk-fact">
+                <img src="img/flamingo.svg" alt="Рожевий фламінго стоїть у воді">
+                <div>
+                    <h3>Чому фламінго рожеві?</h3>
+                    <p>Колір їм дають каротиноїди з їжі: дрібних рачків і водоростей. Пташенята
+                       вилуплюються сірувато-білими та рожевіють поступово.</p>
+                </div>
+            </article>
+
+            <article class="rk-fact">
+                <img src="img/uranus.svg" alt="Блакитна планета Уран із вертикальним кільцем">
+                <div>
+                    <h3>Планета, що лежить на боці</h3>
+                    <p>Вісь обертання Урана нахилена приблизно на 98°. Тому кожен його полюс
+                       близько 42 земних років освітлений Сонцем, а потім стільки ж перебуває в темряві.</p>
+                </div>
+            </article>
+
+            <article class="rk-fact">
+                <img src="img/wall.svg" alt="Мур із вежею, що тягнеться пагорбами">
+                <div>
+                    <h3>Велика китайська стіна</h3>
+                    <p>Це не один суцільний мур, а система укріплень різних епох. За обстеженням,
+                       результати якого оприлюднили 2012 року, їхня сумарна довжина — понад 21 000 км.</p>
+                </div>
+            </article>
+
+            <article class="rk-fact">
+                <img src="img/chocolate.svg" alt="Плитка шоколаду в обгортці">
+                <div>
+                    <h3>Шоколад колись пили</h3>
+                    <p>Народи Мезоамерики готували з какао-бобів напій, часто гіркий і з перцем.
+                       Звична нам тверда плитка з'явилася лише в XIX столітті.</p>
+                </div>
+            </article>
+        </section>
+
+        <section id="categories">
+            <h2>Categories</h2>
+            <ul class="rk-topics">
+                <li><a href="#scores">Нумізматика</a></li>
+                <li><a href="#scores">Генетика</a></li>
+                <li><a href="#scores">Балет</a></li>
+                <li><a href="#scores">Логіка</a></li>
+                <li><a href="#scores">Садівництво</a></li>
+            </ul>
+        </section>
+
+        <section id="scores">
+            <h2>Scores</h2>
+            <div class="rk-scroll">
+                <table>
+                    <caption class="visually-hidden">Рейтинг п'яти найкращих гравців із балами, країною, категорією та датою</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Rank</th>
+                            <th scope="col">Name</th>
+                            <th scope="col">Score</th>
+                            <th scope="col">Country</th>
+                            <th scope="col">Category</th>
+                            <th scope="col">Date</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>1</td><td>Мирослава</td><td>1240</td><td>Україна</td><td>Балет</td><td>2026-12-14</td></tr>
+                        <tr><td>2</td><td>Tomas</td><td>1185</td><td>Чехія</td><td>Нумізматика</td><td>2026-12-11</td></tr>
+                        <tr><td>3</td><td>Ingrid</td><td>1120</td><td>Норвегія</td><td>Генетика</td><td>2026-12-09</td></tr>
+                        <tr><td>4</td><td>Дем'ян</td><td>1065</td><td>Україна</td><td>Логіка</td><td>2026-12-05</td></tr>
+                        <tr><td>5</td><td>Lucia</td><td>990</td><td>Іспанія</td><td>Садівництво</td><td>2026-12-02</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="subscribe">
+            <h2>Subscribe</h2>
+            <p>Одна головоломка щоранку, відповідь — наступного дня.</p>
+            <button type="button" class="rk-pulse" aria-label="Підписатися на Puzzle of the Day">
+                Puzzle of the Day
+            </button>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>Помітили неточність або хочете запропонувати запитання? Напишіть редакції.</p>
+            <form action="#" method="post" class="rk-form">
+                <label for="rk-name">Ім'я</label>
+                <input type="text" id="rk-name" name="name" placeholder="Як до вас звертатися" required>
+
+                <label for="rk-mail">Email</label>
+                <input type="email" id="rk-mail" name="email" placeholder="player@example.com" required>
+
+                <label for="rk-text">Повідомлення</label>
+                <textarea id="rk-text" name="message" rows="5" placeholder="Текст листа" required></textarea>
+
+                <button type="submit">Надіслати лист</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 World Trivia. Верстка: Рахова Каріна, ТК-41.</p>
+        <p><a href="../index.html">До каталогу робіт</a></p>
+    </footer>
+</body>
+</html>

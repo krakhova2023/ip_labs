@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab7: Flexbox та Grid — Буковинський технологічний університет</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header id="featured_container">
+    <div class="rk-masthead">
+        <a class="rk-brand" href="#">
+            <span class="rk-crest">БТУ</span>
+            <span class="rk-brand-name">Буковинський технологічний університет<small>Чернівці</small></span>
+        </a>
+
+        <input type="checkbox" id="rk-nav-toggle" class="rk-nav-toggle">
+        <label for="rk-nav-toggle" class="rk-nav-button">Меню</label>
+
+        <nav class="rk-menu" aria-label="Головне меню">
+            <ul>
+                <li><a href="#">Про університет</a></li>
+                <li><a href="#">Вступ</a></li>
+                <li><a href="#">Інститути</a></li>
+                <li><a href="#">Дослідження</a></li>
+                <li><a href="#rk-news">Новини</a></li>
+                <li><a href="#">Контакти</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <h1 class="rk-motto">Інженерія, що росте з Буковини</h1>
+
+    <div class="rk-showcase">
+            <a class="rk-feature rk-feature-main" href="#">
+                <img src="img/lead.svg" width="720" height="405" alt="Головний корпус університету">
+                <span class="rk-feature-text">
+                    <span class="rk-label">Головне</span>
+                    <span class="rk-feature-title">Вступна кампанія 2027: приймальна комісія оголосила перелік спеціальностей</span>
+                </span>
+            </a>
+        <div class="rk-feature-stack">
+            <a class="rk-feature rk-feature-side" href="#">
+                <img src="img/side1.svg" width="720" height="405" alt="Екран із програмним кодом">
+                <span class="rk-feature-text">
+                    <span class="rk-label">IT</span>
+                    <span class="rk-feature-title">Хакатон «Розумне місто» зібрав двадцять команд</span>
+                </span>
+            </a>
+            <a class="rk-feature rk-feature-side" href="#">
+                <img src="img/side2.svg" width="720" height="405" alt="Модель атома">
+                <span class="rk-feature-text">
+                    <span class="rk-label">Наука</span>
+                    <span class="rk-feature-title">Лабораторія фізики отримала новий спектрометр</span>
+                </span>
+            </a>
+            <a class="rk-feature rk-feature-side" href="#">
+                <img src="img/side3.svg" width="720" height="405" alt="Паросток рослини">
+                <span class="rk-feature-text">
+                    <span class="rk-label">Довкілля</span>
+                    <span class="rk-feature-title">Студенти висадили навчальний дендрарій</span>
+                </span>
+            </a>
+        </div>
+    </div>
+</header>
+
+<main>
+    <div class="main-container">
+        <section id="rk-news">
+            <div class="rk-news-top">
+                <h2>Новини університету</h2>
+                <a class="rk-more" href="#">Увесь архів &rarr;</a>
+            </div>
+
+            <div class="rk-news-grid">
+                <article class="rk-story">
+                    <a class="rk-story-link" href="#">
+                        <div class="rk-story-pic"><img src="img/news1.svg" width="720" height="405" alt="Ілюстрація: університет"></div>
+                        <div class="rk-story-text">
+                            <span class="rk-label">Університет</span>
+                            <h3>Буковинський технологічний університет оновив освітні програми разом із роботодавцями</h3>
+                            <time datetime="2026-12-18">18 грудня 2026</time>
+                        </div>
+                    </a>
+                </article>
+                <article class="rk-story">
+                    <a class="rk-story-link" href="#">
+                        <div class="rk-story-pic"><img src="img/news2.svg" width="720" height="405" alt="Ілюстрація: наука"></div>
+                        <div class="rk-story-text">
+                            <span class="rk-label">Наука</span>
+                            <h3>Дослідники кафедри матеріалознавства випробовують легкі композити з конопляного волокна</h3>
+                            <time datetime="2026-12-16">16 грудня 2026</time>
+                        </div>
+                    </a>
+                </article>
+                <article class="rk-story">
+                    <a class="rk-story-link" href="#">
+                        <div class="rk-story-pic"><img src="img/news3.svg" width="720" height="405" alt="Ілюстрація: студентам"></div>
+                        <div class="rk-story-text">
+                            <span class="rk-label">Студентам</span>
+                            <h3>Відкрито запис до зимової школи з програмування мікроконтролерів</h3>
+                            <time datetime="2026-12-14">14 грудня 2026</time>
+                        </div>
+                    </a>
+                </article>
+                <article class="rk-story">
+                    <a class="rk-story-link" href="#">
+                        <div class="rk-story-pic"><img src="img/news4.svg" width="720" height="405" alt="Ілюстрація: партнерство"></div>
+                        <div class="rk-story-text">
+                            <span class="rk-label">Партнерство</span>
+                            <h3>Чернівецькі підприємства пропонують третьокурсникам оплачуване стажування</h3>
+                            <time datetime="2026-12-11">11 грудня 2026</time>
+                        </div>
+                    </a>
+                </article>
+                <article class="rk-story">
+                    <a class="rk-story-link" href="#">
+                        <div class="rk-story-pic"><img src="img/news5.svg" width="720" height="405" alt="Ілюстрація: події"></div>
+                        <div class="rk-story-text">
+                            <span class="rk-label">Події</span>
+                            <h3>На ярмарку інженерних ідей студенти показали розумну теплицю та робота-сортувальника</h3>
+                            <time datetime="2026-12-09">9 грудня 2026</time>
+                        </div>
+                    </a>
+                </article>
+                <article class="rk-story">
+                    <a class="rk-story-link" href="#">
+                        <div class="rk-story-pic"><img src="img/news6.svg" width="720" height="405" alt="Ілюстрація: спорт"></div>
+                        <div class="rk-story-text">
+                            <span class="rk-label">Спорт</span>
+                            <h3>Збірна з настільного тенісу здобула кубок міжуніверситетського турніру</h3>
+                            <time datetime="2026-12-07">7 грудня 2026</time>
+                        </div>
+                    </a>
+                </article>
+                <article class="rk-story">
+                    <a class="rk-story-link" href="#">
+                        <div class="rk-story-pic"><img src="img/news7.svg" width="720" height="405" alt="Ілюстрація: культура"></div>
+                        <div class="rk-story-text">
+                            <span class="rk-label">Культура</span>
+                            <h3>Театральна студія готує різдвяну виставу за буковинськими мотивами</h3>
+                            <time datetime="2026-12-04">4 грудня 2026</time>
+                        </div>
+                    </a>
+                </article>
+                <article class="rk-story">
+                    <a class="rk-story-link" href="#">
+                        <div class="rk-story-pic"><img src="img/news8.svg" width="720" height="405" alt="Ілюстрація: бібліотека"></div>
+                        <div class="rk-story-text">
+                            <span class="rk-label">Бібліотека</span>
+                            <h3>Наукова бібліотека відкрила цілодобовий доступ до електронних підручників</h3>
+                            <time datetime="2026-12-02">2 грудня 2026</time>
+                        </div>
+                    </a>
+                </article>
+            </div>
+        </section>
+    </div>
+</main>
+
+<footer class="rk-bottom">
+    <p>Лабораторна робота №7. Виконала Рахова Каріна, ТК-41. <a href="../index.html">До каталогу робіт</a></p>
+</footer>
+
+</body>
+</html>

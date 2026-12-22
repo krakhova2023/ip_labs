@@ -1,0 +1,450 @@
+/* Lab8: стилі сторінки з Lab7, переписані на SCSS (mobile-first).
+   Виконала Рахова Каріна, ТК-41 */
+
+// ---------- Кольори ----------
+$primary-color: #3d1638;
+$secondary-color: #9fe3c1;
+$text-color: #2a1f29;
+$accent-color: #8e2a6b;
+$muted-color: #756674;
+$page-color: #fbf7f4;
+$white-color: #fff;
+$line-color: #eadfe7;
+
+// ---------- Розміри шрифтів ----------
+$font-xs: 12px;
+$font-sm: 13px;
+$font-md: 17px;
+$font-lead-mobile: 20px;
+$font-lead: 26px;
+$font-motto-mobile: 28px;
+$font-section: 32px;
+$font-motto: 38px;
+
+$round: 16px;
+
+// ---------- Брейкпоінти та міксина ----------
+$breakpoints: (
+    mobile: 576px,
+    tablet: 768px,
+    desktop: 1024px
+);
+
+@mixin respond-to($breakpoint) {
+
+    @if map-has-key($breakpoints, $breakpoint) {
+
+        @media (min-width: map-get($breakpoints, $breakpoint)) {
+
+            @content;
+
+        }
+
+    }
+
+}
+
+// ---------- Базові стилі ----------
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Corbel, Lato, "Noto Sans", sans-serif;
+    line-height: 1.5;
+    color: $text-color;
+    background: $page-color;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+// ---------- Анімації ----------
+@keyframes rk-unfold {
+    from { opacity: 0; transform: scale(.94); }
+    to   { opacity: 1; transform: scale(1); }
+}
+
+@keyframes rk-slide {
+    from { opacity: 0; transform: translateX(-40px); }
+    to   { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes rk-wobble {
+    0%, 100% { transform: rotate(0); }
+    25%      { transform: rotate(-8deg); }
+    75%      { transform: rotate(8deg); }
+}
+
+// ---------- Header ----------
+#featured_container {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    padding: 0 4% 36px;
+    color: $white-color;
+    background: radial-gradient(circle at top right, $accent-color, $primary-color 70%);
+
+    .rk-masthead {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 16px;
+        padding: 18px 0;
+        border-bottom: 1px solid rgba($white-color, .25);
+    }
+
+    .rk-brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+
+        &:hover .rk-crest {
+            animation: rk-wobble .6s ease;
+        }
+    }
+
+    .rk-crest {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 54px;
+        height: 54px;
+        font-weight: 800;
+        color: $primary-color;
+        background: $secondary-color;
+        border-radius: 50% 50% 50% 8px;
+    }
+
+    .rk-brand-name {
+        display: flex;
+        flex-direction: column;
+        max-width: 230px;
+        font-weight: 700;
+        line-height: 1.2;
+
+        small {
+            font-size: $font-xs;
+            font-weight: 400;
+            color: $secondary-color;
+        }
+    }
+
+    .rk-nav-toggle {
+        position: absolute;
+        opacity: 0;
+        pointer-events: none;
+
+        &:checked ~ .rk-menu {
+            display: block;
+        }
+    }
+
+    .rk-nav-button {
+        display: block;
+        padding: 6px 16px;
+        border: 2px solid $secondary-color;
+        border-radius: 30px;
+        cursor: pointer;
+
+        @include respond-to(tablet) {
+            display: none;
+        }
+    }
+
+    .rk-menu {
+        display: none;
+        width: 100%;
+
+        @include respond-to(tablet) {
+            display: block;
+            width: auto;
+        }
+
+        ul {
+            display: flex;
+            flex-direction: column;
+            flex-wrap: wrap;
+            gap: 6px;
+            list-style: none;
+
+            @include respond-to(tablet) {
+                flex-direction: row;
+            }
+        }
+
+        a {
+            display: block;
+            padding: 7px 14px;
+            border-radius: 30px;
+            transition: background-color .25s ease, color .25s ease;
+
+            &:hover,
+            &:focus {
+                color: $primary-color;
+                background: $secondary-color;
+            }
+        }
+    }
+
+    .rk-motto {
+        font-size: $font-motto-mobile;
+        line-height: 1.15;
+        animation: rk-slide .7s ease-out both;
+
+        @include respond-to(tablet) {
+            font-size: $font-motto;
+        }
+    }
+
+    .rk-showcase {
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+
+        @include respond-to(desktop) {
+            flex-direction: row;
+        }
+    }
+
+    .rk-feature {
+        position: relative;
+        display: flex;
+        overflow: hidden;
+        border-radius: $round;
+        animation: rk-unfold .7s ease-out both;
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform .45s ease;
+        }
+
+        &:hover img {
+            transform: scale(1.07);
+        }
+    }
+
+    .rk-feature-text {
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+        padding: 14px 16px;
+        background: linear-gradient(transparent, rgba(29, 8, 27, .92) 45%);
+    }
+
+    .rk-feature-main {
+        flex: none;
+        min-height: 300px;
+
+        @include respond-to(tablet) {
+            min-height: 360px;
+        }
+
+        @include respond-to(desktop) {
+            flex: 3 1 0;
+            min-height: 420px;
+        }
+
+        .rk-feature-title {
+            font-size: $font-lead-mobile;
+
+            @include respond-to(tablet) {
+                font-size: $font-lead;
+            }
+        }
+    }
+
+    .rk-feature-stack {
+        display: flex;
+        flex: none;
+        flex-direction: column;
+        gap: 18px;
+
+        @include respond-to(tablet) {
+            flex-direction: row;
+        }
+
+        @include respond-to(desktop) {
+            flex: 2 1 0;
+            flex-direction: column;
+        }
+    }
+
+    .rk-feature-side {
+        flex: none;
+        min-height: 190px;
+
+        @include respond-to(tablet) {
+            flex: 1 1 0;
+            min-height: 200px;
+        }
+
+        @include respond-to(desktop) {
+            min-height: 140px;
+        }
+    }
+
+    .rk-feature-title {
+        font-size: $font-md;
+        font-weight: 700;
+        line-height: 1.3;
+    }
+}
+
+.rk-label {
+    padding: 2px 10px;
+    font-size: $font-xs;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: $primary-color;
+    background: $secondary-color;
+    border-radius: 4px;
+}
+
+// ---------- Новини (grid) ----------
+.main-container {
+    max-width: 1340px;
+    margin: 0 auto;
+    padding: 48px 4%;
+
+    .rk-news-top {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 26px;
+
+        h2 {
+            font-size: $font-section;
+            color: $primary-color;
+            border-left: 8px solid $secondary-color;
+            padding-left: 14px;
+        }
+    }
+
+    .rk-more {
+        font-weight: 700;
+        color: $accent-color;
+        border-bottom: 2px solid transparent;
+        transition: border-color .25s ease;
+
+        &:hover {
+            border-color: $accent-color;
+        }
+    }
+
+    .rk-news-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 22px;
+
+        @include respond-to(tablet) {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        @include respond-to(desktop) {
+            grid-template-columns: repeat(4, 1fr);
+        }
+    }
+
+    .rk-story {
+        overflow: hidden;
+        background: $white-color;
+        border: 1px solid $line-color;
+        border-radius: $round;
+        animation: rk-unfold .5s ease-out both;
+        transition: translate .3s ease, box-shadow .3s ease;
+
+        &:hover {
+            translate: 0 -6px;
+            box-shadow: 0 16px 30px rgba($primary-color, .18);
+
+            h3 {
+                color: $accent-color;
+            }
+        }
+
+        &:nth-child(even) {
+            animation-delay: .15s;
+        }
+    }
+
+    .rk-story-link {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+    }
+
+    .rk-story-pic {
+        aspect-ratio: 16 / 9;
+        overflow: hidden;
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+    }
+
+    .rk-story-text {
+        display: flex;
+        flex: 1;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        padding: 16px;
+
+        h3 {
+            flex: 1;
+            font-size: $font-md;
+            line-height: 1.35;
+            transition: color .25s ease;
+        }
+
+        time {
+            font-size: $font-sm;
+            color: $muted-color;
+        }
+    }
+}
+
+.rk-bottom {
+    padding: 22px 4%;
+    text-align: center;
+    color: $white-color;
+    background: $primary-color;
+
+    a {
+        color: $secondary-color;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}

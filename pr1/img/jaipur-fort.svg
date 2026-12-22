@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9e4f5"/><stop offset="1" stop-color="#f9d9a0"/></linearGradient></defs>
+  <rect width="800" height="500" fill="url(#sky)"/>
+  <path d="M0 430 L170 260 L360 330 L560 190 L800 340 V430 Z" fill="#8a9a5b"/><path d="M230 300 h340 v-90 h-40 v-40 h-50 v40 h-60 v-70 h-60 v70 h-60 v-30 h-70 z" fill="#d7a15f"/><g fill="#7a4a2a"><rect x="270" y="240" width="26" height="40"/><rect x="340" y="240" width="26" height="40"/><rect x="420" y="240" width="26" height="40"/><rect x="500" y="240" width="26" height="40"/></g>
+  <rect y="430" width="800" height="70" fill="#2d1b33" opacity=".82"/>
+  <text x="400" y="476" font-family="Verdana, sans-serif" font-size="32" fill="#fff" text-anchor="middle">Форт Амбер</text>
+</svg>

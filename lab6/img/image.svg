@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="250" height="250" viewBox="0 0 250 250">
+    <rect width="250" height="250" rx="16" fill="#e6e0f5"/>
+    <circle cx="125" cy="108" r="66" fill="#2e2a6b"/>
+    <circle cx="125" cy="108" r="52" fill="none" stroke="#b08d57" stroke-width="4" stroke-dasharray="9 7"/>
+    <g fill="#e6e0f5">
+        <circle cx="111" cy="94" r="7"/><circle cx="139" cy="94" r="7"/>
+        <circle cx="111" cy="122" r="7"/><circle cx="139" cy="122" r="7"/>
+    </g>
+    <path d="M30 196 C80 150 160 232 220 176" fill="none" stroke="#b08d57" stroke-width="4"/>
+    <text x="125" y="232" text-anchor="middle" fill="#2e2a6b" font-size="24" font-family="Century Gothic, sans-serif">Стібок</text>
+</svg>

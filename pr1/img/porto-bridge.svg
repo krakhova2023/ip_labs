@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3c5a0"/><stop offset="1" stop-color="#d96c75"/></linearGradient></defs>
+  <rect width="800" height="500" fill="url(#sky)"/>
+  <rect y="340" width="800" height="90" fill="#3b6c8e"/><path d="M90 390 Q400 60 710 390" fill="none" stroke="#35283d" stroke-width="16"/><path d="M0 190 H800 M0 385 H800" stroke="#35283d" stroke-width="12"/><path d="M200 190 V300 M300 190 V245 M400 190 V225 M500 190 V245 M600 190 V300" stroke="#35283d" stroke-width="6"/>
+  <rect y="430" width="800" height="70" fill="#2d1b33" opacity=".82"/>
+  <text x="400" y="476" font-family="Verdana, sans-serif" font-size="32" fill="#fff" text-anchor="middle">Міст Луїша I</text>
+</svg>

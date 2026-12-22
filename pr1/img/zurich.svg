@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d6ecff"/><stop offset="1" stop-color="#f4f1ea"/></linearGradient></defs>
+  <rect width="800" height="500" fill="url(#sky)"/>
+  <g fill="#59606e"><rect x="250" y="160" width="70" height="240"/><rect x="340" y="160" width="70" height="240"/><path d="M250 160 Q285 60 320 160 Z M340 160 Q375 60 410 160 Z"/><rect x="410" y="270" width="190" height="130"/></g><rect y="390" width="800" height="40" fill="#5c93b8"/><circle cx="285" cy="210" r="16" fill="#f2d479"/>
+  <rect y="430" width="800" height="70" fill="#2d1b33" opacity=".82"/>
+  <text x="400" y="476" font-family="Verdana, sans-serif" font-size="32" fill="#fff" text-anchor="middle">Цюрих · Гросмюнстер</text>
+</svg>

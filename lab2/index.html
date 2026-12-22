@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab2 — Меню сайту</title>
+</head>
+<body>
+    <header>
+        <h1>Меню навчального сайту</h1>
+    </header>
+
+    <nav aria-label="Головне меню">
+        <ul>
+            <li><a href="../index.html">Стартова сторінка</a></li>
+            <li>
+                <a href="#works">Роботи</a>
+                <ul>
+                    <li>
+                        <a href="#works">Перші кроки в HTML</a>
+                        <ol>
+                            <li><a href="../lab1/index.html">Lab1 — Картка студентки</a></li>
+                            <li><a href="../lab2/index.html">Lab2 — Це меню</a></li>
+                        </ol>
+                    </li>
+                    <li>
+                        <a href="#works">Мультимедіа та форми</a>
+                        <ol start="3">
+                            <li><a href="../lab3/index.html">Lab3 — Танцювальний колектив «Ритм»</a></li>
+                            <li><a href="../lab4/index.html">Lab4 — Анкета студента</a></li>
+                        </ol>
+                    </li>
+                </ul>
+            </li>
+            <li><a href="#links">Посилання</a></li>
+            <li><a href="#about">Про сторінку</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="works">
+            <h2>Роботи</h2>
+            <p>У меню роботи поділені на дві тематичні групи, а всередині кожної пронумеровані по порядку.</p>
+        </section>
+
+        <section id="about">
+            <h2>Про сторінку</h2>
+            <p>Тут відпрацьовано багаторівневі списки: вкладений список завжди міститься всередині пункту <code>li</code>.</p>
+            <p>Проєкт зберігається в репозиторії GitHub, щоб було видно історію змін.</p>
+        </section>
+
+        <aside id="links">
+            <h2>Де ще повчитися</h2>
+            <ul>
+                <li><a href="https://git-scm.com/book/uk/v2" target="_blank" rel="noopener">Книга Pro Git українською</a></li>
+                <li><a href="https://docs.github.com/en/pages" target="_blank" rel="noopener">GitHub Pages</a></li>
+                <li><a href="https://validator.w3.org/" target="_blank" rel="noopener">Валідатор W3C</a></li>
+                <li><a href="https://prometheus.org.ua/" target="_blank" rel="noopener">Курси Prometheus</a></li>
+            </ul>
+        </aside>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Рахова Каріна, ТК-41</p>
+    </footer>
+</body>
+</html>

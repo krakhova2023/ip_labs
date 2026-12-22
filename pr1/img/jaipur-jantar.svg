@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbe6b8"/><stop offset="1" stop-color="#e9a178"/></linearGradient></defs>
+  <rect width="800" height="500" fill="url(#sky)"/>
+  <polygon points="220,430 560,100 560,430" fill="#b5523b"/><path d="M80 430 Q400 250 720 430" fill="none" stroke="#f7e7d4" stroke-width="26"/><circle cx="660" cy="110" r="48" fill="#fff" opacity=".8"/>
+  <rect y="430" width="800" height="70" fill="#2d1b33" opacity=".82"/>
+  <text x="400" y="476" font-family="Verdana, sans-serif" font-size="32" fill="#fff" text-anchor="middle">Джантар-Мантар</text>
+</svg>

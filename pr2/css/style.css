@@ -1,0 +1,565 @@
+/* ПР2. Верстка фрейму "Home" з Landing Page UI Kit
+   Виконала Рахова Каріна, група ТК-41
+   Кольори, шрифт та інтервали перенесені з панелі Properties у Figma */
+
+/* 1. Обнулення відступів */
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 2. Палітра макета */
+:root {
+    --text: #2d2d2d;        /* Text color */
+    --gray: #d8d8d8;        /* Gray */
+    --blue: #3366ff;        /* Blue */
+    --yellow: #f8d57e;      /* Yellow */
+    --light-purple: #ece7fb;/* Light purple */
+    --off-white: #fcfaf5;   /* Off white */
+    --hero-bg: #f7f5fd;
+    --video-bg: #f2faf8;
+    --input-border: #d0d0d0;
+    --radius: 10px;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    font-size: 18px;          /* Body Text 18px - Regular */
+    line-height: 32px;
+    color: var(--text);
+    background: #fff;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+.rk-container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 100px;
+}
+
+/* 3. Заголовки та підзаголовки */
+.rk-title {                     /* Headline 80px - SemiBold · 80/90 */
+    font-size: 80px;
+    line-height: 90px;
+    font-weight: 600;
+}
+
+.rk-subtitle {
+    opacity: .5;
+}
+
+.rk-subtitle--light {
+    opacity: .4;
+}
+
+/* 4. Кнопки */
+.rk-btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    border-radius: var(--radius);
+    font-family: inherit;
+    font-size: 18px;
+    line-height: 32px;
+    cursor: pointer;
+    transition: filter .2s ease, transform .2s ease;
+}
+
+.rk-btn:hover {
+    filter: brightness(.92);
+    transform: translateY(-2px);
+}
+
+.rk-btn--yellow {               /* 203 × 64 */
+    width: 203px;
+    height: 64px;
+    background: var(--yellow);
+    color: var(--text);
+}
+
+.rk-btn--small-text {
+    font-size: 16px;
+    line-height: 24px;
+}
+
+.rk-btn--blue {                 /* 153 × 54 / 116 × 54 */
+    height: 54px;
+    padding: 0 50px;
+    background: var(--blue);
+    color: #fff;
+}
+
+/* 5. Шапка */
+.rk-header__inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100px;
+}
+
+.rk-header__nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.rk-header__link:hover {
+    color: var(--blue);
+}
+
+/* 6. Головний екран */
+.rk-hero {
+    background: var(--hero-bg);
+}
+
+.rk-hero__inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
+
+.rk-hero__content {             /* Auto layout: vertical, gap 41 */
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 41px;
+    width: 466px;
+}
+
+.rk-hero__text {                /* Auto layout: vertical, gap 30 */
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.rk-hero__text .rk-title {
+    max-width: 424px;
+}
+
+.rk-hero__image {
+    width: 500px;
+    height: 460px;
+    object-fit: cover;
+    border-radius: var(--radius);
+}
+
+/* 7. Відеоблок */
+.rk-video {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 70px 20px;
+    background: var(--video-bg);
+}
+
+.rk-video__frame {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 765px;
+    height: 460px;
+    border-radius: var(--radius);
+    overflow: hidden;
+}
+
+.rk-video__frame::after {       /* Linear gradient overlay #2d2d2d 90% → 50% */
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(45, 45, 45, .9) 0%, rgba(45, 45, 45, .5) 100%);
+}
+
+.rk-video__cover {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.rk-video__play {
+    position: relative;
+    z-index: 1;
+    margin-left: 8px;
+    transform: rotate(90deg);   /* у Figma полігон повернуто на 90° */
+    transition: transform .2s ease;
+}
+
+.rk-video__frame:hover .rk-video__play {
+    transform: rotate(90deg) scale(1.15);
+}
+
+/* 8. Партнери */
+.rk-logos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+}
+
+.rk-logos__list {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 935px;
+}
+
+/* 9. Переваги */
+.rk-features {
+    display: flex;
+    justify-content: center;
+    padding: 116px 20px;
+}
+
+.rk-features__list {            /* Auto layout: horizontal, gap 60 */
+    display: flex;
+    gap: 60px;
+}
+
+.rk-feature {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 230px;
+    text-align: center;
+}
+
+.rk-feature__title {            /* Secondary Body Text Title 18px - SemiBold */
+    margin-top: 40px;
+    font-size: 18px;
+    line-height: 32px;
+    font-weight: 600;
+}
+
+.rk-feature__text {
+    margin-top: 15px;
+    line-height: 24px;
+    opacity: .5;
+}
+
+/* 10. Відгук */
+.rk-feedback {
+    display: flex;
+    justify-content: center;
+    padding: 50px 20px;
+    background: var(--light-purple);
+}
+
+.rk-feedback__inner {           /* Auto layout: horizontal, gap 60, center */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+}
+
+.rk-feedback__image {
+    width: 353px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.rk-feedback__quote {           /* Auto layout: vertical, gap 20 / 40 */
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    width: 418px;
+}
+
+.rk-feedback__author {
+    margin-top: 20px;        /* 40px від тексту (20 gap + 20) */
+    font-style: normal;
+    opacity: .5;
+}
+
+/* 11. Заклик до дії */
+.rk-cta {
+    display: flex;
+    justify-content: center;
+    padding: 60px 20px;
+    background: var(--off-white);
+}
+
+.rk-cta__inner {                /* Auto layout: horizontal, gap 100, center */
+    display: flex;
+    align-items: center;
+    gap: 100px;
+}
+
+.rk-cta__content {              /* Auto layout: vertical, gap 40 */
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 40px;
+    width: 385px;
+}
+
+.rk-cta__text {                 /* Auto layout: vertical, gap 30 */
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.rk-cta__image {
+    width: 475px;
+    height: 360px;
+    object-fit: cover;
+    border-radius: var(--radius);
+}
+
+/* 12. Підвал */
+.rk-footer {
+    padding: 70px 80px;
+    line-height: 24px;
+}
+
+.rk-footer__inner {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1119px;
+}
+
+.rk-footer__left {
+    display: flex;
+    flex-direction: column;
+    gap: 75px;
+}
+
+.rk-subscribe {                 /* Auto layout: vertical, gap 12 */
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.rk-subscribe__row {            /* Auto layout: horizontal, gap 20 */
+    display: flex;
+    gap: 20px;
+}
+
+.rk-subscribe__input {
+    width: 320px;
+    height: 54px;
+    padding: 0 20px;
+    border: 1px solid var(--input-border);
+    border-radius: var(--radius);
+    font-family: inherit;
+    font-size: 18px;
+    color: var(--text);
+}
+
+.rk-subscribe__input::placeholder {
+    color: var(--text);
+}
+
+.rk-subscribe__input:focus {
+    outline: 2px solid var(--blue);
+    outline-offset: -1px;
+}
+
+.rk-subscribe .rk-btn--blue {
+    width: 116px;
+    padding: 0;
+}
+
+.rk-footer__legal {             /* Auto layout: horizontal, gap 30 */
+    display: flex;
+    gap: 30px;
+    margin-top: -42px;
+    font-weight: 600;
+}
+
+.rk-footer__right {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.rk-footer__menu {
+    display: flex;
+    gap: 60px;
+}
+
+.rk-footer__menu ul {           /* Auto layout: vertical, gap 16 */
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.rk-footer__menu-title {
+    font-weight: 600;
+}
+
+.rk-footer a:hover {
+    color: var(--blue);
+}
+
+.rk-socials {                   /* Auto layout: horizontal, gap 20 */
+    display: flex;
+    gap: 20px;
+}
+
+.rk-socials a {
+    transition: transform .2s ease;
+}
+
+.rk-socials a:hover {
+    transform: translateY(-3px);
+}
+
+/* 13. Менші екрани (мобільний фрейм 360px) */
+@media (max-width: 1100px) {
+    .rk-container {
+        padding: 0 40px;
+    }
+
+    .rk-hero__image,
+    .rk-cta__image {
+        width: 45%;
+        height: auto;
+    }
+
+    .rk-logos__list {
+        width: auto;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 30px 50px;
+        padding: 20px;
+    }
+
+    .rk-logos {
+        height: auto;
+        padding: 40px 0;
+    }
+
+    .rk-features__list {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .rk-footer {
+        padding: 50px 40px;
+    }
+}
+
+@media (max-width: 767px) {
+    .rk-container {
+        padding: 0 20px;
+    }
+
+    .rk-header__inner {
+        height: 80px;
+    }
+
+    .rk-header__link {
+        display: none;
+    }
+
+    .rk-title {
+        font-size: 50px;
+        line-height: 60px;
+    }
+
+    .rk-hero__inner,
+    .rk-cta__inner,
+    .rk-feedback__inner {
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+    }
+
+    .rk-hero__inner {
+        padding-top: 40px;
+        padding-bottom: 40px;
+    }
+
+    .rk-hero__content,
+    .rk-cta__content,
+    .rk-feedback__quote {
+        width: 100%;
+    }
+
+    .rk-hero__image,
+    .rk-cta__image {
+        width: 100%;
+    }
+
+    .rk-video {
+        padding: 40px 20px;
+    }
+
+    .rk-video__frame {
+        width: 100%;
+        height: 220px;
+    }
+
+    .rk-features {
+        padding: 60px 20px;
+    }
+
+    .rk-features__list {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .rk-feedback__image {
+        width: 200px;
+        height: 230px;
+    }
+
+    .rk-footer {
+        padding: 40px 20px;
+    }
+
+    .rk-footer__inner,
+    .rk-footer__left {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .rk-footer__legal {
+        flex-wrap: wrap;
+        gap: 10px 30px;
+        margin-top: 0;
+    }
+
+    .rk-subscribe__row {
+        flex-direction: column;
+    }
+
+    .rk-subscribe__input,
+    .rk-subscribe .rk-btn--blue {
+        width: 100%;
+    }
+
+    .rk-footer__right {
+        align-items: flex-start;
+        gap: 40px;
+    }
+
+    .rk-footer__menu {
+        flex-wrap: wrap;
+        gap: 30px 40px;
+    }
+}
